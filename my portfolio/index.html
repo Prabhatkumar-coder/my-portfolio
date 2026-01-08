@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prabhat Kumar | Portfolio</title>
+  <meta name="description" content="Prabhat Kumar Portfolio - AI, Chatbot Developer, Computer Science Engineer. View projects, skills, and contact.">
+<meta name="keywords" content="Prabhat Kumar, Portfolio, AI Developer, Chatbot, Python, NLP, TensorFlow, Web Development, Resume">
+<meta name="author" content="Prabhat Kumar">
+<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="Prabhat Kumar Portfolio">
+<meta property="og:description" content="Computer Science Engineer | AI & Chatbot Developer. View projects, skills, and contact.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourwebsite.com">
+<meta property="og:image" content="profile.jpeg">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- MINI HEADER -->
+<header class="mini-header" id="miniHeader">
+  <div class="mini-name">Prabhat Kumar</div>
+  <div class="mini-actions">
+    <a href="#demo">Project Demo</a>
+    <a href="prabhat kumar.pdf" onclick="openResume()">Resume</a>
+  </div>
+</header>
+<!-- RESUME BUTTONS -->
+<div class="resume-actions">
+ <a href="prabhat kumar.pdf" class="resume-btn preview" onclick="openResume()">
+    <i class="fa-solid fa-eye"></i> Preview
+  </a>
+  <a href="prabhat kumar.pdf" download class="resume-btn download" download title="Download my Resume">
+    <i class="fa-solid fa-download"></i> Download
+  </a>
+
+</div>
+
+<!-- RESUME MODAL -->
+<div class="resume-modal" id="resumeModal">
+  <div class="resume-box">
+    <span class="close-btn" onclick="closeResume()">✕</span>
+    <iframe src="resume.pdf"></iframe>
+  </div>
+</div>
+<!-- HERO -->
+<section class="hero" data-aos="fade-up">
+  <div class="profile-pic">
+    <img src="profile.jpeg" alt="Prabhat Kumar">
+  </div>
+</div>
+
+  <h1>Prabhat Kumar</h1>
+  <p>Computer Science Engineer | AI & Chatbot Developer</p>
+
+  <div class="links">
+    <a href="https://github.com/Prabhatkumar-coder">GitHub</a>
+    <a href="">LinkedIn</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section data-aos="fade-right">
+  <h2>About Me</h2>
+  <div class="card">
+    I am a Computer Science Engineering student passionate about Artificial Intelligence,
+    Natural Language Processing, and full-stack development. I enjoy building real-world
+    projects like intelligent chatbots and scalable web applications.
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section data-aos="fade-up">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">Python</div>
+    <div class="skill">SQL</div>
+    <div class="skill">TensorFlow</div>
+    <div class="skill">NLTK</div>
+    <div class="skill">Flask</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">GitHub</div>
+    <div class="skill">VS Code</div>
+  </div>
+</section>
+
+<!-- PROJECT -->
+<section data-aos="zoom-in">
+  <h2>Project</h2>
+  <div class="card">
+    <h3>Conversational Chatbot Using Deep Learning</h3>
+    <p>
+      Built an intelligent chatbot using Python, TensorFlow, NLP, and Hugging Face Transformers.
+      Integrated with Flask and a modern frontend for real-time interaction.
+    </p>
+     <section data-aos="fade-up">
+  <h2>Try Project Live</h2>
+  <div class="card">
+    <iframe 
+      src="https://your-live-project-link.com"
+      width="100%" 
+      height="500"
+      style="border:none;border-radius:15px;">
+    </iframe>
+  </div>
+</section>
+
+    <div class="project-links">
+      <a href="#">Source Code</a>
+      <a href="https://your-live-project-link.com" target="_blank">Try Project</a>
+      <a href="#demo">Watch Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section id="demo" data-aos="fade-up">
+  <h2>Project Working Demo</h2>
+  <div class="card">
+    <iframe width="100%" height="400"
+      src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" data-aos="fade-up">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm" class="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="contact">
+    <div>📧 prabhatkumar.08797@gmail.com</div>
+    <div>📞 +91 7209236624</div>
+  </div>
+</section>
+
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", e => {
+  e.preventDefault();
+
+  fetch("backend/save_contact.php", {
+    method: "POST",
+    body: new FormData(e.target)
+  })
+  .then(res => res.text())
+  .then(data => alert("Message sent"));
+});
+</script>
+<section>
+  <div class="contact">
+  </div>
+</section>
+
+
+<footer>© 2026 Prabhat Kumar</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
